@@ -14,7 +14,7 @@ let package = Package(
         ),
     ],
     dependencies: [
-        .package(url: "https://github.com/AddApptr/RTBSDK.git", exact: "1.12.0-beta2"),
+        .package(url: "https://github.com/AddApptr/RTBSDK.git", exact: "1.12.0"),
         .package(url: "https://github.com/googleads/swift-package-manager-google-mobile-ads.git", "13.3.0"..<"13.4.0"),
     ],
     targets: [
@@ -31,8 +31,8 @@ let package = Package(
         // Mark: Binary Targets
         .binaryTarget(
             name: "GraviteRTBAdMobMediationAdapter",
-            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/rtbsdk/ios/spm/1.12.0-beta2/GraviteRTBAdMobMediationAdapter.zip",
-            checksum: "3cb021f6fdf57556219101f5e263b26d70735551a521f83fd906f3135ebd93a8"
+            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/rtbsdk/ios/spm/1.12.0/GraviteRTBAdMobMediationAdapter.zip",
+            checksum: "4c74fa86192a8766aae32717248ac31c00478b66e6ef944828e3f5835bc2392d"
         ),
     ]
 )
